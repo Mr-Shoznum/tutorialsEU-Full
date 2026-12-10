@@ -7,6 +7,17 @@
         mc:Ignorable="d"
         Title="Labels" Height="450" Width="800">
     <Grid>
-        
+        <StackPanel>
+            <Button x:Name="backBtn" Content="&lt;- Back" Click="backBtn_Click" MaxWidth="60" HorizontalAlignment="Left"/>
+            <StackPanel Orientation="Horizontal">
+                <Label BorderThickness="1" BorderBrush="Black" Margin="5">
+                    <StackPanel>
+                        <Image Source="https://cdn-icons-png.flaticon.com/512/739/739286.png" Width="32" Height="32"/>
+                        <AccessText FontSize="32" Text="Message"></AccessText>
+                    </StackPanel>
+                </Label>
+                <TextBox Width="200" Margin="5"></TextBox>
+            </StackPanel>
+        </StackPanel>
     </Grid>
 </Window>

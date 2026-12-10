@@ -21,6 +21,9 @@ namespace tutorialsEU_Full.TutorialWindows
         {
             InitializeComponent();
             testTextBlock.Text = "Hello from the cs side!";
+
+           
+
         }
         private void backBtn_Click(object sender, RoutedEventArgs e)
         {
@@ -35,8 +38,33 @@ namespace tutorialsEU_Full.TutorialWindows
 
             System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(url) { UseShellExecute = true });
             e.Handled = true;
-        
-        
+        }
+        private void ShowCodeBehindChanges_Click(object sender, RoutedEventArgs e)
+        {
+            Button backBtn = new Button();
+            backBtn.Click += backBtn_Click;
+            backBtn.Content = "<- Back";
+            backBtn.MaxWidth = 60;
+            backBtn.HorizontalAlignment = HorizontalAlignment.Left;
+
+
+            System.Windows.Controls.TextBlock myTb = new System.Windows.Controls.TextBlock();
+            myTb.Text = "Hello WORLDS";
+            myTb.Inlines.Add(" this was added using Inlines! ");
+            myTb.Inlines.Add(new Run(" Run text that i added in code behind")
+            {
+                Foreground = Brushes.Red,
+                TextDecorations = TextDecorations.Underline
+            });
+            myTb.TextWrapping = TextWrapping.Wrap;
+            myTb.Foreground = Brushes.BlueViolet;
+
+
+            StackPanel mainPanel = new StackPanel();
+            mainPanel.Children.Add(backBtn);
+            mainPanel.Children.Add(myTb);
+
+            this.Content = mainPanel;
         }
     }
 }

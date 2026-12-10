@@ -51,7 +51,7 @@ namespace tutorialsEU_Full
                     windowSelected = new tutorialsEU_Full.TutorialWindows.TextBlock();
                     break;
                 case "Labels":
-                    windowSelected = new HelloWorld();
+                    windowSelected = new Labels();
                     break;
                 case "TextBox":
                     windowSelected = new HelloWorld();

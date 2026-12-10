@@ -10,6 +10,10 @@
 
         <StackPanel>
             <Label HorizontalAlignment="Center" Content="Main Tutorial Page" FontFamily="Cascadia Code" FontSize="18"/>
+            
+            <!-- Turn this into the control page, and the main page should have nav btns to the type of elements, ie 
+            controls, panels, etc
+            -->
             <Grid ShowGridLines="True" HorizontalAlignment="Center" Margin="0, 50">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="Auto" MaxWidth="150" />
@@ -18,6 +22,10 @@
                 </Grid.ColumnDefinitions>
                 
                 <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
                     <RowDefinition Height="Auto"/>
@@ -47,19 +55,47 @@
 
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="4" Grid.Column="0" Margin="5">Labels</TextBlock>
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="4" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options and code behind</TextBlock>
-                <Button FontFamily="Cascadia Code" Grid.Row="4" Grid.Column="2" Margin="5" Content="Open"/>
+                <Button FontFamily="Cascadia Code" Grid.Row="4" Grid.Column="2" Margin="5" Content="Open" Tag="Labels" Click="SubWindowManager_Click"/>
 
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="5" Grid.Column="0" Margin="5">TextBox</TextBlock>
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="5" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
-                <Button FontFamily="Cascadia Code" Grid.Row="5" Grid.Column="2" Margin="5" Content="Open"/>
+                <Button FontFamily="Cascadia Code" Grid.Row="5" Grid.Column="2" Margin="5" Content="Open"  Tag="TextBox" Click="SubWindowManager_Click"/>
 
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="6" Grid.Column="0" Margin="5">Buttons/Events</TextBlock>
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="6" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
-                <Button FontFamily="Cascadia Code" Grid.Row="6" Grid.Column="2" Margin="5" Content="Open"/>
+                <Button FontFamily="Cascadia Code" Grid.Row="6" Grid.Column="2" Margin="5" Content="Open" Tag="Buttons/Events" Click="SubWindowManager_Click"/>
 
-                <TextBlock FontFamily="Cascadia Code" Grid.Row="7" Grid.Column="0" Margin="5">TextBox</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="7" Grid.Column="0" Margin="5">Radio Buttons</TextBlock>
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="7" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
-                <Button FontFamily="Cascadia Code" Grid.Row="7" Grid.Column="2" Margin="5" Content="Open"/>
+                <Button FontFamily="Cascadia Code" Grid.Row="7" Grid.Column="2" Margin="5" Content="Open" Tag="RadioButtons" Click="SubWindowManager_Click"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="8" Grid.Column="0" Margin="5">Check Boxes</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="8" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="8" Grid.Column="2" Margin="5" Content="Open" Tag="CheckBoxes" Click="SubWindowManager_Click"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="9" Grid.Column="0" Margin="5">Password Box</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="9" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="9" Grid.Column="2" Margin="5" Content="Open" Tag="CheckBoxes" Click="SubWindowManager_Click"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="10" Grid.Column="0" Margin="5">Images</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="10" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="10" Grid.Column="2" Margin="5" Content="Open" Tag="CheckBoxes" Click="SubWindowManager_Click"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="11" Grid.Column="0" Margin="5">Slider Databinding Triggers</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="11" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="11" Grid.Column="2" Margin="5" Content="Open" Tag="CheckBoxes" Click="SubWindowManager_Click"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="12" Grid.Column="0" Margin="5">Calendar</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="12" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="12" Grid.Column="2" Margin="5" Content="Open" Tag="CheckBoxes" Click="SubWindowManager_Click"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="13" Grid.Column="0" Margin="5">Date Picker</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="13" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="13" Grid.Column="2" Margin="5" Content="Open" Tag="CheckBoxes" Click="SubWindowManager_Click"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="13" Grid.Column="0" Margin="5">Expander</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="13" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="13" Grid.Column="2" Margin="5" Content="Open" Tag="CheckBoxes" Click="SubWindowManager_Click"/>
 
             </Grid>
         </StackPanel>

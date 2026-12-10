@@ -1,0 +1,81 @@
+﻿<Window x:Class="tutorialsEU_Full.TutorialWindows.TextBox"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:tutorialsEU_Full.TutorialWindows"
+        mc:Ignorable="d"
+        Title="TextBox" Height="200" Width="400">
+    <Grid>
+        <ScrollViewer VerticalScrollBarVisibility="Visible">
+
+            <StackPanel>
+            <Button x:Name="backBtn" Content="&lt;- Back" Click="backBtn_Click" MaxWidth="60" HorizontalAlignment="Left"/>
+                <StackPanel>
+                    <StackPanel>
+                        <Label FontWeight="Bold" Content="Wrapping and Returning"/>
+                        <TextBox 
+                       FontSize="30" 
+                       Margin="15"
+                       AcceptsReturn="True"
+                       TextWrapping="Wrap"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <Label FontWeight="Bold" Content="No wrap"/>
+                        <TextBox 
+                        FontSize="30" 
+                        Margin="15"
+                        AcceptsReturn="True"
+                        TextWrapping="NoWrap"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <Label FontWeight="Bold" Content="Wrap with overflow"/>
+                        <TextBox 
+                        FontSize="30" 
+                        Margin="15"
+                        AcceptsReturn="True"
+                        TextWrapping="WrapWithOverflow"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <Label FontWeight="Bold" Content="Spell Check"/>
+                        <TextBox 
+                        FontSize="30" 
+                        Margin="15"
+                        AcceptsReturn="True"
+                        SpellCheck.IsEnabled="True"
+                        Language="en-US"
+                        TextWrapping="WrapWithOverflow"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <Label FontWeight="Bold" Content="Funky Check"/>
+                        <TextBox 
+                        FontSize="30" 
+                        Margin="15"
+                        AcceptsReturn="True"
+                        SpellCheck.IsEnabled="True"
+                        Language="en-US"
+                        TextWrapping="WrapWithOverflow"
+                            Background="Aqua"
+                            Foreground="Brown"
+                            Text="Hello World!"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <Label FontWeight="Bold" Content="READ ONLY Funky Box"/>
+                        <TextBox 
+                        FontSize="30" 
+                        Margin="15"
+                        AcceptsReturn="True"
+                        SpellCheck.IsEnabled="True"
+                        Language="en-US"
+                        TextWrapping="WrapWithOverflow"
+                        Background="Aqua"
+                        Foreground="Brown"
+                        IsReadOnly="True"
+                        Text="Hello World!"/>       
+                    </StackPanel>
+                </StackPanel>
+            </StackPanel>
+        </ScrollViewer>
+
+    </Grid>
+</Window>

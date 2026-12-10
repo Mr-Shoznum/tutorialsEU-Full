@@ -54,21 +54,33 @@ namespace tutorialsEU_Full
                     windowSelected = new Labels();
                     break;
                 case "TextBox":
-                    windowSelected = new HelloWorld();
+                    windowSelected = new tutorialsEU_Full.TutorialWindows.TextBox();
                     break;
                 case "Buttons/Events":
+                    windowSelected = new ButtonsEvents();
+                    break;
+                case "RadioButtons":
                     windowSelected = new HelloWorld();
                     break;
-                case "1":
+                case "CheckBoxes":
                     windowSelected = new HelloWorld();
                     break;
-                case "2":
+                case "PasswordBox":
                     windowSelected = new HelloWorld();
                     break;
-                case "3":
+                case "Images":
                     windowSelected = new HelloWorld();
                     break;
-                case "4":
+                case "SliderDataBinding":
+                    windowSelected = new HelloWorld();
+                    break;
+                case "Calendar":
+                    windowSelected = new HelloWorld();
+                    break;
+                case "DatePicker":
+                    windowSelected = new HelloWorld();
+                    break;
+                case "Expander":
                     windowSelected = new HelloWorld();
                     break;
                 default:

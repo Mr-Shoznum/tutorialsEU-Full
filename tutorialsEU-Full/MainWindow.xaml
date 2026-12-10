@@ -1,0 +1,68 @@
+﻿<Window x:Class="tutorialsEU_Full.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:tutorialsEU_Full"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" MinWidth="700">
+    <Grid>
+
+        <StackPanel>
+            <Label HorizontalAlignment="Center" Content="Main Tutorial Page" FontFamily="Cascadia Code" FontSize="18"/>
+            <Grid ShowGridLines="True" HorizontalAlignment="Center" Margin="0, 50">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" MaxWidth="150" />
+                    <ColumnDefinition Width="Auto" MaxWidth="500" />
+                    <ColumnDefinition Width="Auto" MaxWidth="100" />
+                </Grid.ColumnDefinitions>
+                
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="0" Grid.Column="0" Margin="5" Width="100" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center">Title</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="0" Grid.Column="1" Margin="5" Width="250" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center">Description</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="0" Grid.Column="2" Margin="5" Width="60"  TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center">Project</TextBlock>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="1" Grid.Column="0" Margin="5">Hello World</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="1" Grid.Column="1" Margin="5">A basic "hello world" program, showings bare basics of WPF, XAML, &amp; C#</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="1" Grid.Column="2" Margin="5" Content="Open" Click="HelloWorldBtn_Click"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="2" Grid.Column="0" Margin="5">GUI Properties</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="2" Grid.Column="1" Margin="5">A quick demo of accessing GUI properties of the WPF work load</TextBlock>
+                <Button Name="GUIPropertiesBtn" FontFamily="Cascadia Code" Grid.Row="2" Grid.Column="2" Margin="5" Content="Open" Click="GUIPropertiesBtn_Click"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="3" Grid.Column="0" Margin="5">TextBlocks</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="3" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options and code behind</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="3" Grid.Column="2" Margin="5" Content="Open"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="4" Grid.Column="0" Margin="5">Labels</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="4" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options and code behind</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="4" Grid.Column="2" Margin="5" Content="Open"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="5" Grid.Column="0" Margin="5">TextBox</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="5" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="5" Grid.Column="2" Margin="5" Content="Open"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="6" Grid.Column="0" Margin="5">Buttons/Events</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="6" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="6" Grid.Column="2" Margin="5" Content="Open"/>
+
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="7" Grid.Column="0" Margin="5">TextBox</TextBlock>
+                <TextBlock FontFamily="Cascadia Code" Grid.Row="7" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options</TextBlock>
+                <Button FontFamily="Cascadia Code" Grid.Row="7" Grid.Column="2" Margin="5" Content="Open"/>
+
+            </Grid>
+        </StackPanel>
+
+    </Grid>
+</Window>

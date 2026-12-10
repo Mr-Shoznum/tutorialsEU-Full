@@ -35,15 +35,15 @@
 
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="1" Grid.Column="0" Margin="5">Hello World</TextBlock>
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="1" Grid.Column="1" Margin="5">A basic "hello world" program, showings bare basics of WPF, XAML, &amp; C#</TextBlock>
-                <Button FontFamily="Cascadia Code" Grid.Row="1" Grid.Column="2" Margin="5" Content="Open" Click="HelloWorldBtn_Click"/>
+                <Button FontFamily="Cascadia Code" Grid.Row="1" Grid.Column="2" Margin="5" Content="Open" Tag="HelloWorld" Click="SubWindowManager_Click"/>
 
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="2" Grid.Column="0" Margin="5">GUI Properties</TextBlock>
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="2" Grid.Column="1" Margin="5">A quick demo of accessing GUI properties of the WPF work load</TextBlock>
-                <Button Name="GUIPropertiesBtn" FontFamily="Cascadia Code" Grid.Row="2" Grid.Column="2" Margin="5" Content="Open" Click="GUIPropertiesBtn_Click"/>
+                <Button Name="GUIPropertiesBtn" FontFamily="Cascadia Code" Grid.Row="2" Grid.Column="2" Margin="5" Content="Open" Tag="GUIProperties" Click="SubWindowManager_Click"/>
 
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="3" Grid.Column="0" Margin="5">TextBlocks</TextBlock>
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="3" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options and code behind</TextBlock>
-                <Button FontFamily="Cascadia Code" Grid.Row="3" Grid.Column="2" Margin="5" Content="Open"/>
+                <Button FontFamily="Cascadia Code" Grid.Row="3" Grid.Column="2" Margin="5" Content="Open" Tag="TextBlock" Click="SubWindowManager_Click"/>
 
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="4" Grid.Column="0" Margin="5">Labels</TextBlock>
                 <TextBlock FontFamily="Cascadia Code" Grid.Row="4" Grid.Column="1" Margin="5">How to use TextBlocks, and their various options and code behind</TextBlock>

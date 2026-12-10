@@ -7,6 +7,13 @@
         mc:Ignorable="d"
         Title="GUI_properties" Height="450" Width="800">
     <Grid>
+        <StackPanel>
+            <Button x:Name="backBtn" Content="&lt;- Back" Click="backBtn_Click" MaxWidth="60" HorizontalAlignment="Left"/>
+            <Button x:Name="myButton"
+                Content="my button"
+                Height="415"   >
+            </Button>
+        </StackPanel>
         
     </Grid>
 </Window>

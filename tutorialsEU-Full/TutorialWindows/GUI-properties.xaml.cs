@@ -20,6 +20,15 @@ namespace tutorialsEU_Full.TutorialWindows
         public GUI_properties()
         {
             InitializeComponent();
+            myButton.FontSize = 50;
+            myButton.Content = "Hello World";
+
         }
+        private void backBtn_Click(object sender, RoutedEventArgs e)
+        {
+            this.Close();
+        }
+
     }
+
 }

@@ -6,6 +6,7 @@
         xmlns:local="clr-namespace:tutorialsEU_Full.TutorialWindows"
         mc:Ignorable="d"
         Title="Hello World Window" Height="450" Width="800">
+    
     <Grid>
         
         <StackPanel>

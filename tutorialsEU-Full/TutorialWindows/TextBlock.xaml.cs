@@ -20,6 +20,7 @@ namespace tutorialsEU_Full.TutorialWindows
         public TextBlock()
         {
             InitializeComponent();
+            testTextBlock.Text = "Hello from the cs side!";
         }
         private void backBtn_Click(object sender, RoutedEventArgs e)
         {

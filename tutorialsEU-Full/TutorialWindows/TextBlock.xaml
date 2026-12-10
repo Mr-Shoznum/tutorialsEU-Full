@@ -12,8 +12,29 @@
             <TextBlock> Hello <Bold>World!</Bold> and Hello <Italic>you!</Italic>
                 <LineBreak/>
                 Go to <Hyperlink RequestNavigate="Hyperlink_RequestNavigate" NavigateUri="https://www.google.com">here!!!</Hyperlink>
-
             </TextBlock>
+            <Label FontWeight="Bold">Text wrapping with over flow</Label>
+            <TextBlock TextWrapping="WrapWithOverflow" Margin="10">
+                Lorem ipsum dolor sit <Span Foreground="DarkCyan" FontWeight="Bold">amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</Span> ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </TextBlock>
+
+            <Label FontWeight="Bold">Text wrapping set to wrap</Label>
+            <TextBlock TextWrapping="Wrap" Margin="10">
+    Lorem ipsum dolor sit amet, consectetur <Span Background="Cornsilk"> adipiscing elit, sed do eiusmod tempor incididunt ut labore </Span> et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation <Span FontWeight="Bold" Background="Black">ullamco laboris nisi ut aliquip</Span> ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </TextBlock>
+
+            <Label FontWeight="Bold">Text wrapping set to no wrap</Label>
+            <TextBlock TextWrapping="NoWrap" Margin="10">
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </TextBlock>
+
+            <Label FontWeight="Bold" Content="Code Behind Testing"/>
+            <TextBlock x:Name="testTextBlock" TextWrapping="Wrap" Margin="10">
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+            </TextBlock>
+        
         </StackPanel>
+        
+        
     </Grid>
 </Window>

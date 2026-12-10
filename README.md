@@ -8,3 +8,9 @@ Layout containers: Grid, StackPanel, WrapPanel, DockPanel, Canvas
 Data binding and XAML fundamentals
 
 I've made my own modifications along the way, so this isn't a copy of the original tutorial code.
+
+# !!This project is programmed by hand for the purpose of learning!!
+![funny image](Documents/Images/funny-ai.png)
+
+# Original Source
+https://www.youtube.com/watch?v=oSeYvMEH7jc&t=6376s

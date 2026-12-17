@@ -9,6 +9,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
+using tutorialsEU_Full.TutorialGroupPages;
 using tutorialsEU_Full.TutorialWindows;
 
 namespace tutorialsEU_Full
@@ -21,6 +22,8 @@ namespace tutorialsEU_Full
         public MainWindow()
         {
             InitializeComponent();
+            MainFrame.Navigate(new group1Page());
+
         }
 
 

@@ -22,7 +22,6 @@ namespace tutorialsEU_Full.TutorialGroupPages
         public group1Page()
         {
             InitializeComponent();
-
         }
 
         #region
